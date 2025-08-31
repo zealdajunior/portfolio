@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="portfolio.css">
+        <link rel="stylesheet" href="reponsive.css">
+    </head>
+    <body>
+        <nav style="position: absolute; top: 10px; left: 10px;">
+            <a href="portfolio.html" style="color: #FF0000; text-decoration: none; font-size: 24px;">Back to Portfolio</a>
+        </nav>
+        <button id="mode-toggle" type="button" style="position: absolute; top: 10px; right: 10px; background-color: #cc0000; color: white; border: none; padding: 10px 20px; cursor: pointer; font-size: 16px; border-radius: 5px;">Toggle Mode</button>
+        <style>
+            body{
+                background-color:  #121212;
+                display: flex;
+                height: 100dvh;
+                align-items: center;
+                justify-content: center;
+                margin: 2rem;
+                color:#FF0000;
+            }
+            
+            .container{
+                display: flex;
+                flex-direction: column;
+                box-shadow: 0 0 20px red;
+                border: 1px solid #FF0000;
+                border-radius: 2px;
+                padding-top: 30px;
+                padding-left: 30px;
+                padding-bottom: 20px;
+                height: 50rem;
+                background-color:black;
+                gap: 10px;
+                align-items: center;
+            }
+            label{
+                padding-right:20rem;
+                font-size: 32px;
+            }
+            ::placeholder{
+                font-size: 22px;
+            }
+            input{
+                padding-left: 8px;
+                font-size: 20px;
+                width: 70%;
+                height: 2rem;
+            }
+            textarea{
+                text-align: left;
+                margin-top: 20px;
+                height: 400px;
+                width: 70%;
+                border-radius: 5px;
+                padding: 10px;
+                font-size: 32px;
+            }
+            #btn{
+                width: 30%;
+                height: 3rem;
+                font-size: 1.5rem;
+                font-weight:600;
+                border-radius: 1rem;
+                background-color: #FF0000;
+                border: none;
+            }
+            #date{
+                background-color: white;
+                color: black;
+            }
+            #output,#output1{
+                font-size: 18px;
+                color: red;
+            }
+
+            /* Light Mode*/
+            .light-mode body {
+                background-color: white !important;
+                color: #007bff !important;
+            }
+            .light-mode .container {
+                box-shadow: 0 0 20px #007bff !important;
+                border: 1px solid #007bff !important;
+                background-color: #f0f0f0 !important;
+            }
+            .light-mode label, .light-mode #output, .light-mode #output1 {
+                color: #007bff !important;
+            }
+            .light-mode #btn {
+                background-color: #007bff !important;
+            }
+            .light-mode nav a {
+                color: #007bff !important;
+            }
+            @media (max-width: 768px) {
+                body {
+                    margin: 1rem;
+                }
+                .container {
+                    padding-left: 10px;
+                    padding-right: 10px;
+                    padding-top: 20px;
+                    height: auto;
+                    gap: 5px;
+                }
+                label {
+                    padding-right: 0;
+                    font-size: 24px;
+                }
+                input, textarea {
+                    width: 90%;
+                    font-size: 18px;
+                }
+                textarea {
+                    height: 200px;
+                    font-size: 24px;
+                }
+                #btn {
+                    width: 50%;
+                    font-size: 1.2rem;
+                }
+                nav {
+                    top: 5px;
+                    left: 5px;
+                }
+                nav a {
+                    font-size: 18px;
+                }
+                #mode-toggle {
+                    top: 5px;
+                    right: 5px;
+                    padding: 8px 15px;
+                    font-size: 14px;
+                }
+            }
+            @media (max-width: 480px) {
+                label {
+                    font-size: 20px;
+                }
+                input, textarea {
+                    width: 95%;
+                }
+                #btn {
+                    width: 60%;
+                }
+            }
+        </style>
+            <form class="container"> 
+                <label>Name</label>
+                <input type="text" placeholder="Name" id="name">
+                <div id="output"></div>
+                <label>Email</label>
+                <input type="email" placeholder="Email" id="email">
+                <div id="output1"></div>
+                <label class="label">Subject</label>
+                <textarea name="message" rows="5" cols="30" maxlength="250"></textarea>
+                <input type="date" id="date">
+                <button type="submit" id="btn" onclick="onlclick()">Submit</button>
+            </form>
+        <script defer>
+            const form = document.querySelector('form');
+            form.addEventListener('submit', (e) =>{
+                const nameInput = document.getElementById("name");
+                const emailInput = document.getElementById("email");
+                let output = document.getElementById("output");
+                let output1 = document.getElementById("output1");
+                if(!nameInput.value ){
+                    e.preventDefault();
+                    output.textContent = "please fill the field";
+                }else if(!emailInput.value.includes('@') || !emailInput.value.includes('.') ){
+                    e.preventDefault();
+                    output1.textContent = "Enter a valid Email";
+                }
+            })
+        </script>
+    </body>
+</html>

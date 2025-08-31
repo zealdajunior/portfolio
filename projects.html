@@ -1,0 +1,54 @@
+foi<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Zeald's Projects</title>
+        <link rel="stylesheet" href="portfolio.css">
+        <link rel="stylesheet" href="reponsive.css">
+    </head>
+    <body>
+        <nav style="position: absolute; top: 10px; left: 10px;">
+            <a href="portfolio.html" style="color: #FF0000; text-decoration: none; font-size: 24px;">Back to Portfolio</a>
+        </nav>
+        <button id="mode-toggle" style="position: absolute; top: 10px; right: 10px; background-color: #cc0000; color: white; border: none; padding: 10px 20px; cursor: pointer; font-size: 16px; border-radius: 5px;">Toggle Mode</button>
+        <style>
+            @media (max-width: 768px) {
+                nav {
+                    top: 5px !important;
+                    left: 5px !important;
+                }
+                nav a {
+                    font-size: 18px !important;
+                }
+                #mode-toggle {
+                    top: 5px !important;
+                    right: 5px !important;
+                    padding: 8px 15px !important;
+                    font-size: 14px !important;
+                }
+            }
+            @media (max-width: 480px) {
+                nav a {
+                    font-size: 16px !important;
+                }
+                #mode-toggle {
+                    padding: 6px 12px !important;
+                    font-size: 12px !important;
+                }
+            }
+        </style>
+        <section class="middle">
+            <h1>Projects</h1>
+            <div class="projects">
+                <ul>
+                    <li>Built 8+ project using HTML,CSS and JS</li>
+                    <li>Made a To-do app in python</li>
+                    <li>Created custom scripts using bash codes from Github, that scanned open ports on Web application,phones and routers .</li>
+                    <li>Built a custom functional calculator on the Web</li>
+                </ul>
+            </div>
+        </section>
+        <script defer src="./portfolio.js"></script>
+    </body>
+</html>

@@ -1,0 +1,140 @@
+@media (max-width:768px){
+    body{
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+    .detail h1{
+        font-size: 24px;
+    }
+    .detail{
+        padding: 2rem;
+    }
+    header{
+        width: 100%;
+    }
+    .About{
+        display: flex;
+        flex-direction: column;
+    }
+    section{
+        width: 100%;
+    }
+    nav ul{
+        display: flex;
+        align-items: center;
+        gap: 0;
+        flex-wrap: wrap;
+    }
+    nav ul li{
+        padding: 1rem;
+    }
+    .left-bar{
+        margin: 0;
+        padding-left: 0;
+    }
+    .rig-bar{
+        margin-right: 0;
+    }
+    section h1{
+        font-size: 28px;
+        padding-left: 15px;
+    }
+    .middle h1{
+        font-size: 28px;
+    }
+    .about-content1, .about-content2, .about-content3{
+        font-size: 20px;
+        padding: 8px;
+    }
+    .educ p, .educ li, .educ h1{
+        font-size: 20px;
+    }
+    .circle, .circle1, .circle2{
+        padding: 30px;
+    }
+    .projects {
+        padding: 10px;
+    }
+    .projects li {
+        padding: 15px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width:480px){
+    .detail h1{
+        font-size: 20px;
+    }
+    .detail{
+        padding: 1rem;
+    }
+    nav ul li{
+        padding: 0.5rem;
+    }
+    nav ul li a{
+        font-size: 20px;
+    }
+    section h1{
+        font-size: 24px;
+        padding-left: 10px;
+    }
+    .middle h1{
+        font-size: 24px;
+    }
+    .about-content1, .about-content2, .about-content3{
+        font-size: 18px;
+        padding: 6px;
+    }
+    .educ p, .educ li, .educ h1{
+        font-size: 18px;
+    }
+    .circle, .circle1, .circle2{
+        padding: 20px;
+    }
+    .educ{
+        padding: 15px;
+    }
+    .projects li {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width:320px){
+    .detail h1{
+        font-size: 18px;
+    }
+    .detail{
+        padding: 0.5rem;
+    }
+    nav ul li{
+        padding: 0.25rem;
+    }
+    nav ul li a{
+        font-size: 18px;
+    }
+    section h1{
+        font-size: 20px;
+        padding-left: 5px;
+    }
+    .middle h1{
+        font-size: 20px;
+    }
+    .about-content1, .about-content2, .about-content3{
+        font-size: 16px;
+        padding: 4px;
+    }
+    .educ p, .educ li, .educ h1{
+        font-size: 16px;
+    }
+    .circle, .circle1, .circle2{
+        padding: 15px;
+    }
+    .educ{
+        padding: 10px;
+    }
+    .About{
+        padding: 10px;
+        gap: 5px;
+    }
+}
